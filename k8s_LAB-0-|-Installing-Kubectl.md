@@ -1,4 +1,6 @@
 Welcome to the OT-MicroServices-Training wiki!
+
+
 ## Before You Begin
 
 ### Prerequisites
