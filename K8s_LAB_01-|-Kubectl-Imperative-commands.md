@@ -14,6 +14,13 @@
 
 * delete pods 
 
+## Before You Begin
+
+### Prerequisites 
+
+* Kubectl
+
+
 **Run a pod of the Elasticsearch image on our local machines.**
 
  EX- kubectl run <pod_name> --port=<port_number> --image=<image_name>
