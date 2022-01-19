@@ -23,7 +23,7 @@ In the above command, we are using --port for mapping the  port of pod to host s
 * Validate if Employee pod is running fine via logs.
 
        kubectl logs empms-employee
-* Try to access employee from the host system.
+* Try to check health of  employee pod from the host system.
  
        curl localhost:8083/employee/healthz
 
@@ -34,4 +34,7 @@ EX- kubectl delete pod <pod_name>
      kubectl delete pod  empms-employee
    
      kubectl delete pod  empms-es
-   
+** Good To Do**
+***
+Create pods & connectivity between Attendance & MySQL
+
