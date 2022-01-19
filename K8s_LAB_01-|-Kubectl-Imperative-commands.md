@@ -58,5 +58,5 @@ EX- kubectl delete pod <pod_name>
 
 **Good To Do**
 ***
-Create pods & connectivity between Attendance & MySQL
+Create pods between Attendance & MySQL
 
