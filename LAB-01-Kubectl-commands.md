@@ -1,4 +1,14 @@
+**In this section of the lab, we'll be starting with kubectl.**
 
+* using Imperative commands
+
+* Creating Pod for Elastic search
+
+* Creating Pod for Employee
+
+* checking logs of pods
+
+* delete pods 
 
 **Run a pod of the Elasticsearch image on our local machines.**
 
