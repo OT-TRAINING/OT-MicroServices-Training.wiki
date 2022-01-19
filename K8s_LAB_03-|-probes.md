@@ -90,6 +90,15 @@ Let's create a employee replica set empms-es.yml file with probes
                successThreshold: 1
                timeoutSeconds: 10
      
-     
+* Once the manifest is ready let's create a resource from it.
+
+Ex- kubectl apply -f <file_name>
+
+    kubectl apply -f empms-employee.yaml 
+
+* Verify it by listing pod
+
+    kubectl get pods
+  
 
 
