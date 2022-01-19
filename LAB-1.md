@@ -15,3 +15,14 @@ In the above command, we are using --port for mapping the  port of pod to host s
 * Try to access Elasticsearch from the host system.
  
        curl -u elastic:elastic http://localhost:9200
+
+**Run a pod of the Employee image on our local machines.**
+
+    kubectl run empms-employee --port=8083  --image=opstree/empms-employee:1.0
+
+* Validate if Employee pod is running fine via logs.
+
+       kubectl logs empms-employee
+* Try to access employee from the host system.
+ 
+       curl localhost:8083/employee/healthz
