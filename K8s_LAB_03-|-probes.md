@@ -15,33 +15,33 @@
 ***
 Let's create a elastic search replica set yml file with name empms-es.yml
 
-         apiVersion: apps/v1
-         kind: ReplicaSet
+     apiVersion: apps/v1
+     kind: ReplicaSet
+     metadata:
+       name: empms-es
+       labels:
+         app: empms-es
+     spec:
+       replicas: 2
+       selector:
+         matchLabels:
+           app: empms-es
+       template:
          metadata:
-           name: empms-es
            labels:
              app: empms-es
          spec:
-           replicas: 2
-           selector:
-             matchLabels:
-               app: empms-es
-           template:
-             metadata:
-               labels:
-                 app: empms-es
-             spec:
-               containers:
-               - name: empms-es
-                 image: opstree/empms-es:0.1
-                 ports:
-                 - containerPort: 9200
+           containers:
+           - name: empms-es
+             image: opstree/empms-es:0.1
+             ports:
+             - containerPort: 9200
         
 * Once the manifest is ready let's create a resource from it.
 
 Ex- kubectl apply -f <file_name>
 
-    kubectl apply -f empms-es.yaml 
+    kubectl apply -f empms-es.yml 
 
 * Verify it by listing pod
 
@@ -94,11 +94,11 @@ Let's create a employee replica set empms-es.yml file with probes
 
 Ex- kubectl apply -f <file_name>
 
-    kubectl apply -f empms-employee.yaml 
+    kubectl apply -f empms-employee.yml 
 
 * Verify it by listing pod
 
-    kubectl get pods
+       kubectl get pods
   
 
 
