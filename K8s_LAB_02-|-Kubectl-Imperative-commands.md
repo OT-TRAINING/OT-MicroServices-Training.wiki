@@ -4,15 +4,15 @@
 
 **In this section of the lab, we'll be starting with kubectl.**
 
-* using Imperative commands
+* using manifest files
 
-* Creating Pod for Elastic search
+* Creating Pod for ElasticSearch
+
+* Create replicaset for ElasticSearch
 
 * Creating Pod for Employee
 
-* checking logs of pods
-
-* delete pods 
+* Create replicaset for Employee
 
 ## Before You Begin
 
@@ -21,42 +21,118 @@
 * Kubectl
 
 
-**Run a pod of the Elasticsearch image on our local machines.**
+**Run a pod of the Elasticsearch image on our local machines by manifest file.**
 
- EX- kubectl run <pod_name> --port=<port_number> --image=<image_name>
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: elasticsearch
+  labels:
+    app: elasticsearch
+spec:
+  containers:
+    - name: elasticsearch
+      image: opstree/empms-es:1.0
+      ports:
+        - containerPort: 9200
+        - containerPort: 9300
+      env:
+        - name: ES_JAVA_OPTS 
+          value: -Xmx512m -Xms512m
+        - name: ELASTIC_PASSWORD
+          value: elastic  
+```
+ Save the above file with name of es-pod.yaml
 
-    kubectl run empms-es --port=9200 --image=opstree/empm-es:0.1
-In the above command, we are using --port for mapping the  port of pod to host system & --image for image name
-
-* Validate if Elasticsearch pod is running fine via logs.
-
-   EX- kubectl logs <pod_name>
-
-       kubectl logs empms-es
-* Try to access Elasticsearch from the host system.
+ Run the following command to create the pod
  
-       curl -u elastic:elastic http://localhost:9200
+```bash
+ kubectl apply -f es-pod.yaml
+```
 
-**Run a pod of the Employee image on our local machines.**
+**Create replicaset for Elasticsearch**
+```
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: elasticsearch-rs
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: elasticsearch
+  template:
+    metadata:
+      labels:
+        app: elasticsearch
+    spec:
+      containers:
+      - name: elasticsearch
+        image: opstree/empms-es:1.0
+        ports:
+        - containerPort: 9200
+        - containerPort: 9300
+```
+Save the above file as es-rs.yaml
 
-    kubectl run empms-employee --port=8083  --image=opstree/empms-employee:1.0
+Run the following command to create the replicaset
+```bash
+kubectl apply -f es-rs.yaml
+```
 
-* Validate if Employee pod is running fine via logs.
+**Now create a pod for Employee**
 
-       kubectl logs empms-employee
-* Try to check health of  employee pod from the host system.
- 
-       curl localhost:8083/employee/healthz
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: employee
+  labels:
+    app: employee
+spec:
+  containers:
+    - name: employee
+      image: opstree/empms-employee:1.0
+      ports:
+        - containerPort: 8083
+```
+Save the file as emp-pod.yaml
 
-**Delete Pods**
-***
-EX- kubectl delete pod <pod_name>
+Run the following command to create the pod
+```bash
+kubectl apply -f emp-pod.yaml
+```
+**Create a replicaset for employee**
+```
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: employee-rs
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: employee
+  template:
+    metadata:
+      labels:
+        app: employee
+    spec:
+      containers:
+      - name: employee
+        image: opstree/empms-employee:1.0
+        ports:
+        - containerPort: 8083
+```
+Save the file as emp-rs.yaml
 
-     kubectl delete pod  empms-employee
-   
-     kubectl delete pod  empms-es
+Run the following command to create the replicaset
+```bash
+kubectl apply -f emp-rs.yaml
+```
 
 **Good To Do**
 ***
-Create pods & connectivity between Attendance & MySQL
+Create pods & replicasets for Attendance & MySQL
 
