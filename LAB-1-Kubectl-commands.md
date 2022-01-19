@@ -34,7 +34,8 @@ EX- kubectl delete pod <pod_name>
      kubectl delete pod  empms-employee
    
      kubectl delete pod  empms-es
-** Good To Do**
+
+**Good To Do**
 ***
 Create pods & connectivity between Attendance & MySQL
 
