@@ -8,9 +8,9 @@
 
 * Creating Pod for ElasticSearch
 
-* Create replicaset for ElasticSearch
-
 * Creating Pod for Employee
+
+* Create replicaset for ElasticSearch
 
 * Create replicaset for Employee
 
@@ -51,6 +51,30 @@ spec:
  kubectl apply -f es-pod.yaml
 ```
 
+**Now create a pod for Employee**
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: employee
+  labels:
+    app: employee
+spec:
+  containers:
+    - name: employee
+      image: opstree/empms-employee:1.0
+      ports:
+        - containerPort: 8083
+```
+Save the file as emp-pod.yaml
+
+Run the following command to create the pod
+```bash
+kubectl apply -f emp-pod.yaml
+```
+
+
 **Create replicaset for Elasticsearch**
 ```
 apiVersion: apps/v1
@@ -81,28 +105,7 @@ Run the following command to create the replicaset
 kubectl apply -f es-rs.yaml
 ```
 
-**Now create a pod for Employee**
 
-```
-apiVersion: v1
-kind: Pod
-metadata:
-  name: employee
-  labels:
-    app: employee
-spec:
-  containers:
-    - name: employee
-      image: opstree/empms-employee:1.0
-      ports:
-        - containerPort: 8083
-```
-Save the file as emp-pod.yaml
-
-Run the following command to create the pod
-```bash
-kubectl apply -f emp-pod.yaml
-```
 **Create a replicaset for employee**
 ```
 apiVersion: apps/v1
