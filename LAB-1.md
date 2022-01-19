@@ -26,3 +26,12 @@ In the above command, we are using --port for mapping the  port of pod to host s
 * Try to access employee from the host system.
  
        curl localhost:8083/employee/healthz
+
+**Delete Pods**
+***
+EX- kubectl delete pod <pod_name>
+
+     kubectl delete pod  empms-employee
+   
+     kubectl delete pod  empms-es
+   
