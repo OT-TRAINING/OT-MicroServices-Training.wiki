@@ -144,10 +144,13 @@ Ex- kubectl apply -f <file_name>
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr06.png) 
 
 * Now check the health of employee pod 
+
 Ex- kubectl exec -it <pod_name> /bin/sh
+
      kubectl exec -it empms-employee-gjjq4 /bin/sh
-      
-    curl localhost:8083/employee/healthz
+          
+curl localhost:8083/employee/healthz
+
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr1.png)
   
 
