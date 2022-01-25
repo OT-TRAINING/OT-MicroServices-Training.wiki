@@ -42,11 +42,13 @@ Let's create a elastic search replica set yml file with name empms-es.yml
 Ex- kubectl apply -f <file_name>
 
     kubectl apply -f empms-es.yml
-![](OT-MicroServices-Training/image/lab03/tr01) 
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr01.png) 
 
 * Verify it by listing pod
 
-     kubectl get pods
+       kubectl get pods
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr05.png) 
 
 ### Push image to Docker hub repo
 * Create a account on [docker hub](https://hub.docker.com/) to push the images  
@@ -54,14 +56,17 @@ Ex- kubectl apply -f <file_name>
 * Run a command docker login
 
       docker login
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr02.png) 
 
 * Clone the repo 
 
       git clone git@github.com:OT-TRAINING/OT-MicroServices-Training.git
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr04.png) 
 
 * open the file OT-Microservices-Training/employee/config.yaml and paste the ip of elastic search pod for communication b/w two pods
 
       vim OT-Microservices-Training/employee/config.yaml
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr2.png) 
 
 * Build a image from docker file in the directory OT-Microservices-Training/employee
 
@@ -82,7 +87,7 @@ Ex- kubectl apply -f <file_name>
  Ex- docker push <docker_Account_id/image_tag>
 
       docker push aashutosh19/empms-employee
-
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr03.png) 
 
 ### Employee
 
@@ -136,6 +141,14 @@ Ex- kubectl apply -f <file_name>
 * Verify it by listing pod
 
        kubectl get pods
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr06.png) 
+
+* Now check the health of employee pod 
+Ex- kubectl exec -it <pod_name> /bin/sh
+     kubectl exec -it empms-employee-gjjq4 /bin/sh
+      
+    curl localhost:8083/employee/healthz
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr1.png)
   
 
 
