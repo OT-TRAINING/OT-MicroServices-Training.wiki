@@ -160,7 +160,7 @@ EX- kubectl delete -f <file_name>
      kubectl delete -f  empms-employee.yaml
    
      kubectl delete -f  empms-es.yaml
-![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr07.png)
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr08.png)
 
 
 
