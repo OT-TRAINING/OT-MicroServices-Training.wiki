@@ -38,15 +38,60 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
             ports:
             - containerPort: 9200
 
-Create a resource from this manifest.
+* Create a resource from this manifest.
 
       kubectl apply -f empms-es-deployment.yaml
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab05/tr01.png) 
 
-Validate the Deployment
+* Validate the Deployment
   
       kubectl get deployments
 
-![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr02.png) 
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab05/tr02.png) 
+
+
+**Employee Deployment**
+
+Create a Elastic Search Deployment manifest with name empms-employee-deployment.yaml
+
+    ---
+    apiVersion: apps/v1
+    kind: Deployment
+    metadata:
+      labels:
+        app: empms-employee
+      name: empms-employee
+    spec:
+      replicas: 1
+      selector:
+        matchLabels:
+          app: empms-employee
+      template:
+        metadata:
+          labels:
+            app: empms-employee
+        spec:
+          containers:
+          - image: aashutosh19/em
+            imagePullPolicy: Always
+            name: empms-employee
+            ports:
+            - containerPort: 8083
+    ---        
+
+* Create a resource from this manifest.
+
+      kubectl apply -f empms-employee-deployment.yaml
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab05/tr03.png) 
+
+* Validate the Deployment
+  
+      kubectl get deployments
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab05/tr04.png) 
+
+
+
 
