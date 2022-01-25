@@ -53,7 +53,38 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
 
 **Employee Deployment**
 
-Create a Elastic Search Deployment manifest with name empms-employee-deployment.yaml
+* Clone the repo 
+
+      git clone git@github.com:OT-TRAINING/OT-MicroServices-Training.git
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr04.png) 
+
+* open the file OT-Microservices-Training/employee/config.yaml and paste the ip of elastic search pod for communication b/w two pods
+
+      vim OT-Microservices-Training/employee/config.yaml
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr2.png) 
+
+* Build a image from docker file in the directory OT-Microservices-Training/employee
+
+  Ex- docker build -t <image tag> .
+      
+      cd OT-Microservices-Training/employee
+
+      docker build -t empms-employee .
+
+* create a tag to push the image on docker hub
+
+ EX- docker tag <image_tag>  <docker_Account_id/image_tag>
+
+      docker tag empms-employee:latest aashutosh19/empms-employee
+
+* push image to docker hub
+
+ Ex- docker push <docker_Account_id/image_tag>
+
+      docker push aashutosh19/empms-employee
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr03.png) 
+
+* Create a Elastic Search Deployment manifest with name empms-employee-deployment.yaml
 
     ---
     apiVersion: apps/v1
