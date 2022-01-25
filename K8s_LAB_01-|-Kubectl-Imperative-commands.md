@@ -26,6 +26,10 @@
  EX- kubectl run <pod_name> --port=<port_number> --image=<image_name>
 
     kubectl run empms-es --port=9200 --image=opstree/empms-es:0.1
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr01.png)
+
+
 In the above command, we are using --port for mapping the  port of pod to host system & --image for image name
 
 * Validate if Elasticsearch pod is running fine via logs.
@@ -33,20 +37,34 @@ In the above command, we are using --port for mapping the  port of pod to host s
    EX- kubectl logs <pod_name>
 
        kubectl logs empms-es
-* Try to access Elasticsearch from the host system.
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr02.png)
+
+
+* Try to access Elasticsearch from the pod.
+       
+       kubectl exec -it empms-es /bin/sh
  
        curl -u elastic:elastic http://localhost:9200
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr03.png)
 
 **Run a pod of the Employee image on our local machines.**
 
     kubectl run empms-employee --port=8083  --image=opstree/empms-employee:1.0
 
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr04.png)
+
 * Validate if Employee pod is running fine via logs.
 
        kubectl logs empms-employee
-* Try to check health of  employee pod from the host system.
- 
-       curl localhost:8083/employee/healthz
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr05.png)
+
+* Try to check health of  employee pod from the pod of employee.
+        kubectl exec -it empms-employee /bin/sh
+
+        curl localhost:8083/employee/healthz
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr06.png)
+
 
 **Delete Pods**
 ***
@@ -55,6 +73,9 @@ EX- kubectl delete pod <pod_name>
      kubectl delete pod  empms-employee
    
      kubectl delete pod  empms-es
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr07.png)
+
+
 
 **Good To Do**
 ***
