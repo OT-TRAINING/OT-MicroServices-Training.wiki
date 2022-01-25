@@ -41,7 +41,8 @@ Let's create a elastic search replica set yml file with name empms-es.yml
 
 Ex- kubectl apply -f <file_name>
 
-    kubectl apply -f empms-es.yml 
+    kubectl apply -f empms-es.yml
+![](OT-MicroServices-Training/image/lab03/tr01) 
 
 * Verify it by listing pod
 
