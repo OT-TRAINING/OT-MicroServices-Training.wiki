@@ -92,6 +92,37 @@ Create a Elastic Search Deployment manifest with name empms-employee-deployment.
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab05/tr04.png) 
 
+*  Listing pods
+
+       kubectl get pods
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr06.png) 
+
+* Now check the health of employee pod 
+
+Ex- kubectl exec -it <pod_name> /bin/sh
+
+     kubectl exec -it empms-employee-gjjq4 /bin/sh
+          
+     curl localhost:8083/employee/healthz
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr1.png)
+
+**Delete Pods**
+***
+EX- kubectl delete -f <file_name>
+
+     kubectl delete -f  empms-employee-deployment.yaml
+   
+     kubectl delete -f  empms-es-deployment.yaml
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr08.png)
+
+
+
+**Good To Do**
+***
+Create Deployment for Attendance & MySQL
+
 
 
 
