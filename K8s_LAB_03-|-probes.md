@@ -55,7 +55,7 @@ Ex- kubectl apply -f <file_name>
 
 * Clone the repo 
 
-      git@github.com:OT-TRAINING/OT-MicroServices-Training.git
+      git clone git@github.com:OT-TRAINING/OT-MicroServices-Training.git
 
 * open the file OT-Microservices-Training/employee/config.yaml and paste the ip of elastic search pod for communication b/w two pods
 
