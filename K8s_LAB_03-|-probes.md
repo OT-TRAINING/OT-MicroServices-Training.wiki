@@ -47,22 +47,38 @@ Ex- kubectl apply -f <file_name>
 
     kubectl get pods
 ### Push image to Docker hub repo
-Create a account on [docker hub](https://hub.docker.com/) to push the images  
-Run a command docker login
-     docker login
-Clone the repo 
-     git@github.com:OT-TRAINING/OT-MicroServices-Training.git
-open the file OT-Microservices-Training/employee/config.yaml and paste the ip of elastic search pod for communication b/w two pods
-     vim OT-Microservices-Training/employee/config.yaml
-Build a image from docker file in the directory OT-Microservices-Training/employee
-Ex- docker build -t <image tag> .
-     docker build -t empms-employee .
-create a tag to push the image on docker hub
-EX- docker tag <image_tag>  <docker_Account_id/image_tag>
-     docker tag empms-employee:latest aashutosh19/empms-employee
-push image to docker hub
-Ex- docker push <docker_Account_id/image_tag>
-     docker push aashutosh19/empms-employee
+* Create a account on [docker hub](https://hub.docker.com/) to push the images  
+
+* Run a command docker login
+
+      docker login
+
+* Clone the repo 
+
+      git@github.com:OT-TRAINING/OT-MicroServices-Training.git
+
+* open the file OT-Microservices-Training/employee/config.yaml and paste the ip of elastic search pod for communication b/w two pods
+
+      vim OT-Microservices-Training/employee/config.yaml
+
+* Build a image from docker file in the directory OT-Microservices-Training/employee
+
+  Ex- docker build -t <image tag> .
+
+      docker build -t empms-employee .
+
+* create a tag to push the image on docker hub
+
+ EX- docker tag <image_tag>  <docker_Account_id/image_tag>
+
+      docker tag empms-employee:latest aashutosh19/empms-employee
+
+* push image to docker hub
+
+ Ex- docker push <docker_Account_id/image_tag>
+
+      docker push aashutosh19/empms-employee
+
 
 ### Employee
 
