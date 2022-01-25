@@ -84,7 +84,7 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
       docker push aashutosh19/empms-employee
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr03.png) 
 
-* Create a Elastic Search Deployment manifest with name empms-employee-deployment.yaml
+*Create a Elastic Search Deployment manifest with name empms-employee-deployment.yaml
 
     ---
     apiVersion: apps/v1
