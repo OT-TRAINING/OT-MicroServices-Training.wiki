@@ -45,7 +45,8 @@ Ex- kubectl apply -f <file_name>
 
 * Verify it by listing pod
 
-    kubectl get pods
+     kubectl get pods
+
 ### Push image to Docker hub repo
 * Create a account on [docker hub](https://hub.docker.com/) to push the images  
 
@@ -64,6 +65,7 @@ Ex- kubectl apply -f <file_name>
 * Build a image from docker file in the directory OT-Microservices-Training/employee
 
   Ex- docker build -t <image tag> .
+      
       cd OT-Microservices-Training/employee
 
       docker build -t empms-employee .
