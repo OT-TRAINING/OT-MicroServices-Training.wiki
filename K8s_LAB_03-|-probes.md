@@ -64,6 +64,7 @@ Ex- kubectl apply -f <file_name>
 * Build a image from docker file in the directory OT-Microservices-Training/employee
 
   Ex- docker build -t <image tag> .
+      cd OT-Microservices-Training/employee
 
       docker build -t empms-employee .
 
