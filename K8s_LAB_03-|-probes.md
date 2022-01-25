@@ -103,7 +103,7 @@ Let's create a employee replica set empms-es.yml file with probes
          spec:
            containers:
            - name: empms-employee
-             image: opstree/empms-employee:1.0
+             image: aashutosh19/empms-employee
              ports:
              - containerPort: 8083
              livenessProbe:
