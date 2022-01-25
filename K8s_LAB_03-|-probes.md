@@ -152,6 +152,22 @@ Ex- kubectl exec -it <pod_name> /bin/sh
      curl localhost:8083/employee/healthz
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr1.png)
+
+**Delete Pods**
+***
+EX- kubectl delete -f <file_name>
+
+     kubectl delete -f  empms-employee.yaml
+   
+     kubectl delete -f  empms-es.yaml
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr07.png)
+
+
+
+**Good To Do**
+***
+Create pods Attendance & MySQL
+
   
 
 
