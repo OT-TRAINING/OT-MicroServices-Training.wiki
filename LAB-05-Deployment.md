@@ -42,7 +42,11 @@ Create a resource from this manifest.
 
       kubectl apply -f empms-es-deployment.yaml
 
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab05/tr01.png) 
+
 Validate the Deployment
   
       kubectl get deployments
+
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr02.png) 
 
