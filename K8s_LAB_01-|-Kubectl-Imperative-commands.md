@@ -70,6 +70,8 @@ In the above command, we are using --port for mapping the  port of pod to host s
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr06.png)
 
+**Health check message must be :"Elastic search is running,status:up"**
+
 
 ### Cleanup
 
