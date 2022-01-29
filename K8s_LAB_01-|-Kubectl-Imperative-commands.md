@@ -20,8 +20,9 @@
 
 * Kubectl
 
+## Instructions
 
-**Run a pod of the Elasticsearch image on our local machines.**
+**Run & Validate Elasticsearch image on k8s cluster.**
 
  EX- kubectl run <pod_name> --port=<port_number> --image=<image_name>
 
@@ -33,6 +34,8 @@
 In the above command, we are using --port for mapping the  port of pod to host system & --image for image name
 
 * Validate if Elasticsearch pod is running fine via logs.
+
+        kubectl get pods
 
    EX- kubectl logs <pod_name>
 
