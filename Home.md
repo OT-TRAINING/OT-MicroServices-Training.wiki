@@ -51,6 +51,7 @@ The architecture of the complete microservice interaction looks like this:-
 </div>
 
 ###Labs Detail
+
 |**Labs**|**Description**|
 |--------------------|----------------|
 |k8s_LAB 00 ! Setting up kubectl|In this lab you will about how to install and set up Kubectl.|
