@@ -7,10 +7,10 @@
 * Elastic search
 
 * Employee
-
+## Instructions
 ### Deployment
 
-**Elastic search Deployment**
+####Elastic search Deployment
 
 Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
 
@@ -51,7 +51,7 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab05/tr02.png) 
 
 
-**Employee Deployment**
+####Employee Deployment
 
 * Clone the repo 
 
@@ -139,8 +139,8 @@ Ex- kubectl exec -it <pod_name> /bin/sh
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr1.png)
 
-**Delete Pods**
-***
+###Cleanup
+
 EX- kubectl delete -f <file_name>
 
      kubectl delete -f  empms-employee-deployment.yaml
