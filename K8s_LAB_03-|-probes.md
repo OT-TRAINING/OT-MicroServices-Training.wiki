@@ -11,6 +11,13 @@
 
 * Configuring readiness Probe
 
+## Before You Begin
+
+### Prerequisites 
+* Kubectl
+* Replica set
+
+
 ## Instructions
 ### Elastic Search
 ***
