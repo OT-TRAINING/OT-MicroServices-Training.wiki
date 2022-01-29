@@ -5,11 +5,11 @@
 
 **In this section of the lab, we'll be starting with probes.**
 
-* using yml
+* Using yml
 
-* configuring liveness Probe
+* Configuring liveness Probe
 
-* configuring readiness Probe
+* Configuring readiness Probe
 
 ## Instructions
 ### Elastic Search
@@ -153,6 +153,8 @@ Ex- kubectl exec -it <pod_name> /bin/sh
      curl localhost:8083/employee/healthz
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr1.png)
+
+**Health check message must be :_"Elastic search is running,status:up"_**
 
 ### Cleanup
 EX- kubectl delete -f <file_name>
