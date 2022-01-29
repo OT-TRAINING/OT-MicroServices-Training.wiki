@@ -22,7 +22,7 @@
 
 ## Instructions
 
-**Run & Validate Elasticsearch image on k8s cluster.**
+### Run & Validate Elasticsearch image on k8s cluster
 
  EX- kubectl run <pod_name> --port=<port_number> --image=<image_name>
 
@@ -50,18 +50,20 @@ In the above command, we are using --port for mapping the  port of pod to host s
        curl -u elastic:elastic http://localhost:9200
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr03.png)
 
-**Run a pod of the Employee image on our local machines.**
+### Run & Validate Employee image on k8s cluster
 
     kubectl run empms-employee --port=8083  --image=opstree/empms-employee:1.0
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr04.png)
 
 * Validate if Employee pod is running fine via logs.
-
+       
+       kubectl get pods
        kubectl logs empms-employee
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr05.png)
 
 * Try to check health of  employee pod from the pod of employee.
+       
         kubectl exec -it empms-employee /bin/sh
 
         curl localhost:8083/employee/healthz
@@ -69,8 +71,8 @@ In the above command, we are using --port for mapping the  port of pod to host s
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab01/tr06.png)
 
 
-**Delete Pods**
-***
+### Cleanup
+
 EX- kubectl delete pod <pod_name>
 
      kubectl delete pod  empms-employee
@@ -80,7 +82,7 @@ EX- kubectl delete pod <pod_name>
 
 
 
-**Good To Do**
-***
-Create pods Attendance & MySQL
+## Good To Do
+
+### Run Attendance app with MySQL as a DB
 
