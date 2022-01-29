@@ -50,7 +50,7 @@ The architecture of the complete microservice interaction looks like this:-
   <img src="https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/main/static/frontend.png">
 </div>
 
-###Labs Detail
+### Labs Detail
 
 |**Labs**|**Description**|
 |--------------------|----------------|
