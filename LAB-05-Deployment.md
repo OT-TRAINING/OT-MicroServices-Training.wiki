@@ -7,6 +7,13 @@
 * Elastic search
 
 * Employee
+
+## Before You Begin
+
+### Prerequisites 
+
+* Kubectl
+* Replica set
 ## Instructions
 
 ### Elastic search Deployment
