@@ -11,6 +11,7 @@
 
 * configuring readiness Probe
 
+## Instructions
 ### Elastic Search
 ***
 Let's create a elastic search replica set yml file with name empms-es.yml
@@ -153,8 +154,7 @@ Ex- kubectl exec -it <pod_name> /bin/sh
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr1.png)
 
-**Delete Pods**
-***
+### Cleanup
 EX- kubectl delete -f <file_name>
 
      kubectl delete -f  empms-employee.yaml
@@ -164,9 +164,9 @@ EX- kubectl delete -f <file_name>
 
 
 
-**Good To Do**
-***
-Create pods Attendance & MySQL
+## Good To Do
+
+### Run Attendance app with MySQL as a DB
 
   
 
