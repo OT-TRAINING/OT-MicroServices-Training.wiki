@@ -41,9 +41,9 @@ BuildDate:"2020-11-11T13:17:17Z", GoVersion:"go1.15.2", Compiler:"gc", Platform:
 <p> You can create and manage a Deployment by using the Kubernetes command-line interface, Kubectl. Kubectl uses the Kubernetes API to interact with the cluster. In this module, you'll learn the most common Kubectl commands needed to create Deployments that run your applications on a Kubernetes cluster. </p>
 
 OK, so now that we've got the basics out of the way, let's look at putting this to use. We're going to first create the first Pod of Elastic search , then a Deployment, using YAML.
-## Create Kube Config file
+## Kube Config file
 
-Take kube config file from your instructor and save in your home directory  ~/.kube/testconfig
+**Take kube config file from your instructor and save in your home directory  ~/.kube/testconfig**
 
 
 
