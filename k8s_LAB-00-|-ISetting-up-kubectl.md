@@ -43,7 +43,7 @@ BuildDate:"2020-11-11T13:17:17Z", GoVersion:"go1.15.2", Compiler:"gc", Platform:
 OK, so now that we've got the basics out of the way, let's look at putting this to use. We're going to first create the first Pod of Elastic search , then a Deployment, using YAML.
 ## Kube Config file
 
-**Take kube config file from your instructor and save in your home directory  ~/.kube/testconfig**
+**Take kube config file from your instructor and save it in your home directory  ~/.kube/testconfig**
 
 
 
