@@ -68,7 +68,9 @@ Create a  Employee service  manifest file  with name empms-employee-service.yaml
             targetPort: 8083
        
 
- kubectl apply -f empms-employee-service.yml
+Create the service from this manifest.
+      
+kubectl apply -f empms-employee-service.yml
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab07/tr03.png)
 
 Now let's verify the service
