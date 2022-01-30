@@ -54,6 +54,20 @@ Create a Employee Deployment Resource. Take a refrence from k8s_LAB_05 Deploymen
 
 Create a  Employee service  manifest file  with name empms-employee-service.yaml
 
+      apiVersion: v1
+      kind: Service
+      metadata:
+        name: empms-employee
+      spec:
+        type: LoadBalancer
+        selector:
+          app: empms-employee
+        ports:
+          - protocol: TCP
+            port: 8083
+            targetPort: 8083
+       
+
  kubectl apply -f empms-employee-service.yml
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab07/tr03.png)
 
@@ -65,6 +79,27 @@ Now let's verify the service
 Now open your browser and hit the url  <LoadbalancerDNS>:<target_port>/<health_check>
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab07/tr05.png)
+
+**Health check message must be :_"Elastic search is running,status:up"_**
+
+### Cleanup
+
+EX- kubectl delete svc <service_name>
+                OR
+EX- kubectl delete -f <service_file>
+
+     kubectl delete -f  empms-employee-service.yml
+   
+     kubectl delete svc  empms-es
+![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab07/tr06.png)
+
+
+
+## Good To Do
+
+### Run Attendance app with MySQL as a DB
+
+
 
 
 
