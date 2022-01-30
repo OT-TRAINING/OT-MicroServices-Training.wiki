@@ -59,8 +59,9 @@ The architecture of the complete microservice interaction looks like this:-
 |[K8s_LAB_02 ! Pods and Replicasets](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/K8s_LAB_02-%7C-Pods-and-Replicasets)|In this lab you will learn about how to  create replicaset and pods  using yml file.|
 |[K8s_LAB_03 ! probes](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/K8s_LAB_03-%7C-probes)| In this lab you will learn use case of  probes.|
 |[LAB 04 ! Resource and limits](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_04-%7C-Resource-and-limits) | In this lab you will learn how to create names space and set Resource Quota, resource and limits.|
-| [LAB 05 ! Deployment](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_05-Deployment)|In this lab you will learn about how to create and delete  deployment.|
+| [LAB 05 ! Deployment](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_05-%7C-Deployment)|In this lab you will learn about how to create and delete  deployment.|
 |[LAB 06 ! Horizontal Pod Autoscaling](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_06-%7C-Horizontal-Pod-Autoscaling)|In this lab you will learn about how to create Horizontal Pod Autoscaling.|
+|[LAB 06 ! Service] (https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/K8s_Lab_07-%7C-servcice)|In this lab you will learn about how to create services.|
 
 
 
