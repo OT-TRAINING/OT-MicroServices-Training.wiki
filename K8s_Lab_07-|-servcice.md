@@ -78,7 +78,7 @@ Now let's verify the service
        kubectl get svc
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab07/tr04.png)
 
-Now open your browser and hit the url  <LoadbalancerDNS>:<target_port>/<health_check>
+Now open your browser and hit the url  <Loadbalancer_dns>:<target_port>/<health_check>
 
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab07/tr05.png)
 
