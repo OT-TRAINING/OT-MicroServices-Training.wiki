@@ -54,7 +54,7 @@ The architecture of the complete microservice interaction looks like this:-
 
 |**Labs**|**Description**|
 |--------------------|----------------|
-|[k8s_LAB 00 ! Setting up kubectl](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_00-%7C-ISetting-up-kubectl)|In this lab you will about how to install and set up Kubectl.|
+|[k8s_LAB_00 ! Setting up kubectl](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_00-%7C-ISetting-up-kubectl)|In this lab you will about how to install and set up Kubectl.|
 |[K8s_LAB_01 ! Kubectl Imperative commands](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/K8s_LAB_01-%7C-Kubectl-Imperative-commands)|In this lab you will learn about how to Create,delete and check logs of pods using imperative commands.|
 |[K8s_LAB_02 ! Pods and Replicasets](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/K8s_LAB_02-%7C-Pods-and-Replicasets)|In this lab you will learn about how to  create replicaset and pods  using yml file.|
 |[K8s_LAB_03 ! probes](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/K8s_LAB_03-%7C-probes)| In this lab you will learn use case of  probes.|
