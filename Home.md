@@ -62,6 +62,8 @@ The architecture of the complete microservice interaction looks like this:-
 | [K8s_LAB_05 ! Deployment](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_05-%7C-Deployment)|In this lab you will learn about how to create and delete  deployment.|
 |[K8s_LAB_06 ! Horizontal Pod Autoscaling](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_06-%7C-Horizontal-Pod-Autoscaling)|In this lab you will learn about how to create Horizontal Pod Autoscaling.|
 |[K8s_LAB_07 ! Service](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/K8s_Lab_07-%7C-servcice)|In this lab you will learn about how to create services.|
+|[K8s_LAB_08 ! Secrets and Configmaps](https://github.com/OT-TRAINING/OT-MicroServices-Training/wiki/k8s_LAB_08-%7C-Secrets-and-Configmaps)|In this lab you will learn about how to create configmap and secrets.|
+
 
 
 
