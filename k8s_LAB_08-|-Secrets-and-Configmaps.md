@@ -1,4 +1,4 @@
- **K8s Lab 04**
+ **K8s Lab 08**
 ***
 
 
@@ -32,6 +32,7 @@ Difference in the implementation is that kubectl apply -f:
 ConfigMaps are "unchanged" if the data hasn't changed.
 Secrets are always "configured" - even if the file hasn't changed.
 ```
+## Instructions 
 
 ### Create a secret for the environment variables of Elasticsearch
 
@@ -65,7 +66,7 @@ data:
  kubectl apply -f es-secret.yaml
 ```
 
-**Now create a deployment for Elasticsearch**
+### Now create a deployment for Elasticsearch
 
 ```
 apiVersion: apps/v1
@@ -138,7 +139,7 @@ kubectl apply -f emp-cm.yaml
 ```
 
 
-**Create a deployment for employee**
+### Create a deployment for employee
 ```
 apiVersion: apps/v1
 kind: Deployment
@@ -184,6 +185,6 @@ Run the following command to create the deployment
 kubectl apply -f emp-deploy.yaml
 ```
 
-**Good To Do**
+### Good To Do
 ***
 Create secrets and Configmaps for attendance and Mysql.
