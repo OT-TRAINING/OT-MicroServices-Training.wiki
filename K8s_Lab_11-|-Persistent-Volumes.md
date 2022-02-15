@@ -100,6 +100,7 @@ Execute the below command to check if the Kubernetes cluster is working fine.
 Create a  Persistent Volume  manifest file  with name pv.yml
 
           #PersistentVolume
+          ---
           apiVersion: v1
           kind: PersistentVolume
           metadata:
@@ -126,6 +127,7 @@ Create a persistent volume resource from this manifest.
 Create a  Persistent Volume Claim manifest file  with name pvc.yml
 
           #PersistentVolumeClaim
+          ---
           apiVersion: v1
           kind: PersistentVolumeClaim
           metadata:
