@@ -61,7 +61,7 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
 
 * Clone the repo 
 
-      git clone git@github.com:OT-TRAINING/OT-MicroServices-Training.git
+      git clone https://github.com/OT-TRAINING/OT-MicroServices-Training.git
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr04.png) 
 
 * open the file OT-Microservices-Training/employee/config.yaml and paste the ip of elastic search pod for communication b/w two pods
