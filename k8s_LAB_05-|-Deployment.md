@@ -77,20 +77,20 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
 
       docker build -t empms-employee .
 
-* create a tag to push the image on docker hub
+* Create a tag to push the image on docker hub
 
  EX- docker tag <image_tag>  <docker_Account_id/image_tag>
 
       docker tag empms-employee:latest <your_dockerhub_username>/empms-employee
 
-* push image to docker hub
+* Push image to docker hub
 
  Ex- docker push <docker_Account_id/image_tag>
 
       docker push aashutosh19/empms-employee
 ![](https://github.com/OT-TRAINING/OT-MicroServices-Training/blob/image/image/lab03/tr03.png) 
 
-*Create a Elastic Search Deployment manifest with name empms-employee-deployment.yaml
+* Create a Elastic Search Deployment manifest with name empms-employee-deployment.yaml
 
     ---
     apiVersion: apps/v1
