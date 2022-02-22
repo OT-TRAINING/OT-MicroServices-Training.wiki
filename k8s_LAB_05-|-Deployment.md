@@ -81,7 +81,7 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
 
  EX- docker tag <image_tag>  <docker_Account_id/image_tag>
 
-      docker tag empms-employee:latest aashutosh19/empms-employee
+      docker tag empms-employee:latest <your_dockerhub_username>/empms-employee
 
 * push image to docker hub
 
@@ -110,7 +110,7 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
             app: empms-employee
         spec:
           containers:
-          - image: aashutosh19/em
+          - image: aashutosh19/empms-employee
             imagePullPolicy: Always
             name: empms-employee
             ports:
