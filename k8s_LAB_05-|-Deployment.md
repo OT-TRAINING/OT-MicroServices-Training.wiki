@@ -110,7 +110,7 @@ Create a Elastic Search Deployment manifest with name empms-es-deployment.yaml
             app: empms-employee
         spec:
           containers:
-          - image: aashutosh19/empms-employee
+          - image: aashutosh19/em
             imagePullPolicy: Always
             name: empms-employee
             ports:
